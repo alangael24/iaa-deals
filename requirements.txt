@@ -1,0 +1,2 @@
+httpx
+claude-agent-sdk
